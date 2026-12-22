@@ -93,6 +93,6 @@ This project is an educational password-strength estimator. It does not verify p
 
 ## 👩‍💻 Author
 
+Hebbani Vedartham Thanujasri
 
-
-GitHub: 
+GitHub: https://github.com/thanujasri-02
