@@ -96,3 +96,7 @@ This project is an educational password-strength estimator. It does not verify p
 Hebbani Vedartham Thanujasri
 
 GitHub: https://github.com/thanujasri-02
+
+## Project Status
+
+Completed and tested successfully. The application includes a graphical interface, password strength evaluation, predictable password detection, and automated testing.
